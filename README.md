@@ -118,4 +118,4 @@ Place terminal/dashboard screenshots in the `screenshots/` folder.
 
 ## 👤 Author
 
-Built as an internship-level reference project.
+Built an internship-level project by Bilal Hassan.
