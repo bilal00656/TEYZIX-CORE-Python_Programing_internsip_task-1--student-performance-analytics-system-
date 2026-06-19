@@ -1,0 +1,8 @@
+StudentID,Name,Class,Subjects,Total,Average,Percentage,Grade
+1012,Maryam,BSCS-3,3,270.0,90.0,90.0,A+
+1009,Usman,BSCS-3,3,249.0,83.0,83.0,A
+1007,Hamza,BSCS-3,3,248.0,82.67,82.67,A
+1014,Noor,BSCS-3,3,200.0,66.67,66.67,C
+1006,Fatima,BSCS-3,3,188.0,62.67,62.67,C
+1010,Hira,BSCS-3,3,182.0,60.67,60.67,C
+1004,Ayesha,BSCS-3,3,168.0,56.0,56.0,D

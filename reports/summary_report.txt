@@ -1,0 +1,47 @@
+============================================================
+STUDENT PERFORMANCE ANALYTICS - SUMMARY REPORT
+============================================================
+Generated: 2026-06-19 11:23:04
+Total Students: 20
+Total Records:  60
+Top Student:    Maryam (90.0%)
+Weak Students:  2
+
+Overall Marks Statistics
+------------------------------------------------------------
+  Mean    : 65.08
+  Median  : 64.00
+  Max     : 98.00
+  Min     : 35.00
+  Std     : 19.54
+
+Subject Analysis
+------------------------------------------------------------
+    Subject  Average  Max  Min
+         AI    71.55 98.0 42.0
+Programming    65.70 98.0 39.0
+   Database    65.20 98.0 35.0
+Mathematics    64.08 98.0 41.0
+   Networks    59.09 83.0 44.0
+
+Highest Scoring Subject: AI
+Lowest Scoring Subject:  Networks
+
+Class Analysis
+------------------------------------------------------------
+ Class  AvgPercentage  Students
+BSCS-3          71.67         7
+BSCS-2          61.95         7
+BSCS-1          61.06         6
+
+Grade Distribution
+------------------------------------------------------------
+Grade
+A+      1
+A       3
+B       1
+C       8
+D       5
+Fail    2
+
+============================================================

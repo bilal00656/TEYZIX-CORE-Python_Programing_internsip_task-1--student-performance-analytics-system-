@@ -1,0 +1,8 @@
+StudentID,Name,Class,Subjects,Total,Average,Percentage,Grade
+1018,Rabia,BSCS-2,3,251.0,83.67,83.67,A
+1017,Kashif,BSCS-2,3,208.0,69.33,69.33,C
+1008,Zainab,BSCS-2,3,197.0,65.67,65.67,C
+1015,Tariq,BSCS-2,3,189.0,63.0,63.0,C
+1003,Ahmed,BSCS-2,3,177.0,59.0,59.0,D
+1002,Sara,BSCS-2,3,147.0,49.0,49.0,Fail
+1001,Ali,BSCS-2,3,132.0,44.0,44.0,Fail
